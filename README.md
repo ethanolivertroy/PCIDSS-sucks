@@ -1,6 +1,6 @@
 # PCI-DSS MCP Training
 
-> **Project moved.** The training notebook and Python MCP server moved to [Open Control Tools](https://github.com/ethanolivertroy/open-ctrl-tools) under `pcidss-mcp-training/`. Start with `build-mcp-server.ipynb` and supply your own authorized PCI SSC workbook.
+> **Project moved.** The training notebook and Python MCP server moved to [Open Control Tools](https://github.com/ethanolivertroy/open-ctrl-tools/tree/main/demos/pcidss-mcp-training) under `demos/pcidss-mcp-training/`. Start with `build-mcp-server.ipynb` and supply your own authorized PCI SSC workbook.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ethanolivertroy/pcidss-mcp-training/blob/main/build-mcp-server.ipynb)
 
